@@ -36,9 +36,9 @@
    * более - каждый параметр на новой строке;
 
 1. `Self` проставляется только там, где это необходимо компилятору.
-1. Оператор `guard` предпочтительней `if let else`
-1. 
+1. Оператор `guard` предпочтительней `if let else`.
+
 ***
-_Больше примеров [тут](https://github.com/raywenderlich/swift-style-guide#minimal-imports)_
+_Подробнее [тут](https://github.com/raywenderlich/swift-style-guide#minimal-imports)_
 
 
